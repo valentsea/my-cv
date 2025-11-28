@@ -1,0 +1,13 @@
+services:
+  my-cv:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: my-cv:latest
+    container_name: my-cv-app
+    restart: always
+    ports:
+      - "3000:3000"
+    environment:
+      - NODE_ENV=production
+
